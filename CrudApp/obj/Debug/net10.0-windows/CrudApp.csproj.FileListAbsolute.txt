@@ -1,0 +1,14 @@
+C:\Users\Szymo\Desktop\win-forms\CrudApp\bin\Debug\net10.0-windows\CrudApp.exe
+C:\Users\Szymo\Desktop\win-forms\CrudApp\bin\Debug\net10.0-windows\CrudApp.deps.json
+C:\Users\Szymo\Desktop\win-forms\CrudApp\bin\Debug\net10.0-windows\CrudApp.runtimeconfig.json
+C:\Users\Szymo\Desktop\win-forms\CrudApp\bin\Debug\net10.0-windows\CrudApp.dll
+C:\Users\Szymo\Desktop\win-forms\CrudApp\bin\Debug\net10.0-windows\CrudApp.pdb
+C:\Users\Szymo\Desktop\win-forms\CrudApp\obj\Debug\net10.0-windows\CrudApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Szymo\Desktop\win-forms\CrudApp\obj\Debug\net10.0-windows\CrudApp.AssemblyInfoInputs.cache
+C:\Users\Szymo\Desktop\win-forms\CrudApp\obj\Debug\net10.0-windows\CrudApp.AssemblyInfo.cs
+C:\Users\Szymo\Desktop\win-forms\CrudApp\obj\Debug\net10.0-windows\CrudApp.csproj.CoreCompileInputs.cache
+C:\Users\Szymo\Desktop\win-forms\CrudApp\obj\Debug\net10.0-windows\CrudApp.dll
+C:\Users\Szymo\Desktop\win-forms\CrudApp\obj\Debug\net10.0-windows\refint\CrudApp.dll
+C:\Users\Szymo\Desktop\win-forms\CrudApp\obj\Debug\net10.0-windows\CrudApp.pdb
+C:\Users\Szymo\Desktop\win-forms\CrudApp\obj\Debug\net10.0-windows\CrudApp.genruntimeconfig.cache
+C:\Users\Szymo\Desktop\win-forms\CrudApp\obj\Debug\net10.0-windows\ref\CrudApp.dll
